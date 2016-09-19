@@ -7,4 +7,4 @@
 * 从程序设计到硬件执行
 * 教学计划与考核要求
 
-**下载:** [课件] (https://github.com/)
+**课件下载:** [01-Introduction.pptx] (https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/01-Introduction.pptx)
