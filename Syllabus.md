@@ -17,7 +17,7 @@
 * C程序的基本结构
 * 扑克排序C程序第一版
 
-**课件下载:** [02-Introducing-C.pptx] (https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/02-Introducing-C.pptx)
+**课件下载:** [02-Introducing-C.ppt] (https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/02-Introducing-C.ppt)
 
 **C语言要点总结Cheat Sheet：** [C Reference Card (ANSI) 2.2.pdf] (https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/refs/C%20Reference%20Card%20(ANSI)%202.2.pdf),
  [C Reference Cheat Sheet by Ashlyn Black - Cheatography] (https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/refs/C%20Reference%20Cheat%20Sheet%20by%20Ashlyn%20Black%20-%20Cheatography.pdf)
