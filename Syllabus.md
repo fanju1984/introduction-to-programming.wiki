@@ -7,7 +7,7 @@
 * 从程序设计到硬件执行
 * 教学计划与考核要求
 
-**课件下载:** [01-Introduction.pptx] (https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/01-Introduction.pptx)
+**课件下载:** [01-Introduction.ppt] (https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/01-Introduction.ppt)
 
 ## 第二讲    9月23日    认识C语言与编程准备
 
