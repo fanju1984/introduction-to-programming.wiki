@@ -24,3 +24,14 @@
 
 **源代码：** [hello.c] (https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/hello.c), [first.c] (https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/first.c), [second.c] (https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/second.c)
 
+## 第三讲    9月27日/9月30日    数据与C语言
+
+本讲主要给出作为C语言的程序员应该如何处理**数据**，具体细分为以下四个部分：
+* C语言的数据类型：介绍C语言针对整数、实数、字符等数据的表示与存储方法，并介绍了变量与常量的概念
+* C语言的格式化输入输出：介绍C的程序员如何将输入从IO设备输入以及输出
+* C语言的运算符和表达式：介绍数据是如何进行操作的
+* C语言的数据类型转换：介绍不同数据类型是如何转换的
+
+**课件下载：** 9月27日课件 [03-Data-And-C-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/03-Data-And-C-1.ppt)
+
+**源代码：** 计算BMI代码 [third.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/third.c)
