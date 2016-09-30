@@ -32,6 +32,6 @@
 * C语言的运算符和表达式：介绍数据是如何进行操作的
 * C语言的数据类型转换：介绍不同数据类型是如何转换的
 
-**课件下载：** 9月27日课件 [03-Data-And-C-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/03-Data-And-C-1.ppt)
+**课件下载：** 9月27日课件 [03-Data-And-C-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/03-Data-And-C-1.ppt), 9月30日课件 [03-Data-And-C-2.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/03-Data-And-C-2.ppt)
 
-**源代码：** 计算BMI代码 [third.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/third.c)
+**源代码：** 计算BMI代码 [third.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/third.c), 输入输入代码样例 [showIOs.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/showIOs.c)
