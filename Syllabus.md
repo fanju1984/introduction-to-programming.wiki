@@ -35,3 +35,8 @@
 **课件下载：** 9月27日课件 [03-Data-And-C-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/03-Data-And-C-1.ppt), 9月30日课件 [03-Data-And-C-2.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/03-Data-And-C-2.ppt)
 
 **源代码：** 计算BMI代码 [third.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/third.c), 输入输入代码样例 [showIOs.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/showIOs.c)
+
+## 习题课    10月9日    第一次上机问题分析与随堂测验
+**课件下载:** [Dis01.ppt] (https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/Dis01.ppt)
+**测验题目下载:** [quiz-1.pdf] (https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/assignments/quiz-1.pdf)
+
