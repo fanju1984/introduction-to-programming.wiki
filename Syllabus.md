@@ -37,6 +37,11 @@
 **源代码：** 计算BMI代码 [third.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/third.c), 输入输入代码样例 [showIOs.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/showIOs.c)
 
 ## 习题课    10月9日    第一次上机问题分析与随堂测验
+
+本次上机题目（均来自友学系统，简称YOJ）
+* 必完成题目：[1004] (http://202.112.113.8/problem.php?id=1004), [1005] (http://202.112.113.8/problem.php?id=1005), [1006] (http://202.112.113.8/problem.php?id=1006), [1007] (http://202.112.113.8/problem.php?id=1007)
+* 选完成题目：[1001] (http://202.112.113.8/problem.php?id=1001), [1002] (http://202.112.113.8/problem.php?id=1002), [1003] (http://202.112.113.8/problem.php?id=1003)
+
 **课件下载:** [Dis01.ppt] (https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/Dis01.ppt)
 
 **测验题目下载:** [quiz-1.pdf] (https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/assignments/quiz-1.pdf)
