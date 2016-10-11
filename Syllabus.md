@@ -40,3 +40,13 @@
 **课件下载:** [Dis01.ppt] (https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/Dis01.ppt)
 **测验题目下载:** [quiz-1.pdf] (https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/assignments/quiz-1.pdf)
 
+## 第四讲    10月11日/10月18日    C语言的控制语句
+
+本讲主要介绍作为C语言的程序员应该如何针对上讲介绍的**数据**进行控制操作，具体细分为以下三个部分：
+* C语言的分支控制语句：介绍分支与条件程序结构的概念、逻辑表达式、N-S图表示法，并介绍C语言实现分支的三种语句格式
+* C语言的循环控制语句：介绍循环与条件程序结构的概念，并介绍C语言实现循环的语句格式
+* 逻辑思维与计算机解题：侧重引导学生将真实问题转换为逻辑操作，掌握枚举法，并利用循环语句实现。
+
+**课件下载：** 10月9日课件 [04-Control-Statement-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/04-Control-Statement-1.ppt)
+
+**源代码：** 计算分段（符号）函数代码 [piecewise_func.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/piecewise_func.c)
