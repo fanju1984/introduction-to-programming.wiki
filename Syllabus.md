@@ -53,6 +53,6 @@
 * C语言的循环控制语句：介绍循环与条件程序结构的概念，并介绍C语言实现循环的语句格式
 * 逻辑思维与计算机解题：侧重引导学生将真实问题转换为逻辑操作，掌握枚举法，并利用循环语句实现。
 
-**课件下载：** 10月9日课件 [04-Control-Statement-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/04-Control-Statement-1.ppt)
+**课件下载：** 10月9日课件 [04-Control-Statement-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/04-Control-Statement-1.ppt), 10月18日课件 [04-Control-Statement-2.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/04-Control-Statement-2.ppt)
 
-**源代码：** 计算分段（符号）函数代码 [piecewise_func.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/piecewise_func.c)
+**源代码：** 计算分段（符号）函数代码 [piecewise_func.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/piecewise_func.c), 输入数字并加总 [summing.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/summing.c), 数列求和 [zeno.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/zeno.c), 
