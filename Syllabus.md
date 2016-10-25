@@ -55,4 +55,16 @@
 
 **课件下载：** 10月9日课件 [04-Control-Statement-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/04-Control-Statement-1.ppt), 10月18日课件 [04-Control-Statement-2.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/04-Control-Statement-2.ppt), 10月21日课件 [04-Control-Statement-3.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/04-Control-Statement-3.ppt)
 
-**源代码：** 计算分段（符号）函数代码 [piecewise_func.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/piecewise_func.c), 输入数字并加总 [summing.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/summing.c), 数列求和 [zeno.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/zeno.c), 
+**源代码：** 计算分段（符号）函数代码 [piecewise_func.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/piecewise_func.c), 输入数字并加总 [summing.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/summing.c), 数列求和 [zeno.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/zeno.c)
+
+## 第五讲    10月25日/10月28日    C的数据组织-数组
+
+本讲主要介绍作为C语言的重要数据组织方式**数组**，具体细分为以下几个部分：
+* 数组的概念、定义和初始化
+* 二维数组
+* 数组的排序问题
+* 筛法求素数
+
+**课件下载：** 10月25日课件 [05-Array-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/05-Array-1.ppt)
+**源代码：** 输出字母金字塔 [print_loop.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/print_loop.c), 教室分配代码 [classroom_assignment.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/summing.c), 数列求和 [zeno.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/classroom_assignment.c)
+
