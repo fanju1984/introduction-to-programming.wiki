@@ -65,7 +65,12 @@
 * 数组的排序问题
 * 筛法求素数
 
-**课件下载：** 10月25日课件 [05-Array-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/05-Array-1.ppt)
+**课件下载：** 10月25日课件 [05-Array-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/05-Array-1.ppt),
+10月28日课件 [05-Array-2.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/05-Array-2.ppt)
 
-**源代码：** 输出字母金字塔 [loop_print.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/loop_print.c), 教室分配代码 [classroom_assignment.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/classroom_assignment.c)
+**源代码：** 输出字母金字塔 [loop_print.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/loop_print.c), 
+教室分配代码 [classroom_assignment.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/classroom_assignment.c),
+冒泡排序代码 [bubble_sort.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/bubble_sort.c)
+选择排序代码 [select_sort.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/select_sort.c)
+插入排序代码 [insert_sort.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/insert_sort.c)
 
