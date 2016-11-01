@@ -74,3 +74,17 @@
 选择排序代码 [select_sort.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/select_sort.c),
 插入排序代码 [insert_sort.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/insert_sort.c)
 
+
+## 第六讲    11月1日/11月4日    C语言的函数
+
+本讲主要介绍作为C语言的重要功能**函数**，具体细分为以下几个部分：
+* 函数的简单使用
+* 枚举、递推和递归
+* 函数的深入分析
+
+**课件下载：** 11月1日课件 [06-Func-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/06-Func-1.ppt)
+
+**源代码：** 打印井号 [pound.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pound.c), 
+计算指数 [power.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/power.c),
+
+
