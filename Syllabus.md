@@ -1,4 +1,4 @@
-## 参考书目：## [C Primer Plus](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/books/C-Primer-Plus.pdf)
+## 参考书目: [C Primer Plus](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/books/C-Primer-Plus.pdf)
 
 # 课程大纲（2016 - 2017秋季学期）
 ## 第一讲    9月20日    程序设计概述
