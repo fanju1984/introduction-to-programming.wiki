@@ -90,4 +90,7 @@
 **源代码：** 打印井号 [pound.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pound.c), 
 计算指数 [power.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/power.c),
 
+## 习题课    11月8日    第一次期中模拟试题分析
+
+**课件下载:** [Dis01.ppt] (https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/Dis02.ppt)
 
