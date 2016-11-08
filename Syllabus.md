@@ -92,5 +92,5 @@
 
 ## 习题课    11月8日    第一次期中模拟试题分析
 
-**课件下载:** [Dis01.ppt] (https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/Dis02.ppt)
+**课件下载:** [Dis02.ppt] (https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/Dis02.ppt)
 
