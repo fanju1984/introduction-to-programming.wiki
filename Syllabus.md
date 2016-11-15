@@ -94,3 +94,13 @@
 
 **课件下载:** [Dis02.ppt] (https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/Dis02.ppt)
 
+## 习题课    11月15日    第二、三次期中模拟试题分析
+
+**课件下载:** [Dis03.ppt] (https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/Dis03.ppt)
+
+**特别注意：**：本次课件的第25-27页为期中前内容小节，应仔细阅读，并结合进行复习。
+
+**源代码-1：** [func.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/func.c), [pi.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pi.c),[minmax.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/minmax.c),[split_sequence.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/split_sequence.c),[plan.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/plan.c)
+
+**源代码-2：** [sequence.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/sequence.c), [buddy.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/buddy.c),[miner.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/miner.c),[add.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/add.c),[log.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/log.c)
+
