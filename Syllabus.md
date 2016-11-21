@@ -104,3 +104,6 @@
 
 **源代码-2：** [sequence.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/sequence.c), [buddy.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/buddy.c),[miner.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/miner.c),[add.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/add.c),[log.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/log.c)
 
+## 习题课    11月22日    2016期中考试试题分析
+
+**源代码：** [piecewise-func.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/piecewise-func.c), [vowel.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/vowel.c),[occurrence.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/occurrence.c),[series-sum.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/series-sum.c),[gene.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/gene.c)
