@@ -109,3 +109,13 @@
 **课件下载:** [Dis04.ppt] (https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/Dis04.ppt)
 
 **源代码：** [piecewise-func.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/piecewise-func.c), [vowel.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/vowel.c),[occurrence.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/occurrence.c),[series-sum.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/series-sum.c),[gene.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/gene.c), [series-sum-plus.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/series-sum-plus.c)
+
+
+## 第七讲    11月25日/11月29日/12月2日    递归
+
+本讲主要介绍一种重要的编程方法——递归，具体细分为以下几个部分：
+* 递归初步
+* 递归的典型问题：查找与排序
+* 递归的其它问题
+
+**课件下载：** 11月25日课件 [07-Recursion-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/07-Recursion-1.ppt)
