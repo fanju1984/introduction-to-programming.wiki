@@ -122,4 +122,11 @@
 11月29日课件 [07-Recursion-2.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/07-Recursion-2.ppt),
 12月2日课件 [07-Recursion-3.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/07-Recursion-3.ppt)
 
-**友学练习源代码：** [pro49.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro49.c), [pro50.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro50.c),[pro51.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro51.c),[pro57.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro57.c)
+**友学练习源代码：** [pro49.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro49.c), [pro50.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro50.c),[pro51.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro51.c),[pro57.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro57.c), [pro69.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro69.c),[pro74.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro74.c),[pro92.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro92.c)
+
+## 课程项目    英文单词智能查询
+
+**课程项目介绍：** [CourseProject-Intro.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/course-project/CourseProject-Intro.ppt)
+
+**词典数据下载：** [vocabulary.csv](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/course-project/vocabulary.csv)
+
