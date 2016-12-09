@@ -143,5 +143,5 @@
 
 **课程项目介绍：** [CourseProject-Intro.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/course-project/CourseProject-Intro.ppt)
 
-**词典数据下载：** [vocabulary.csv](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/course-project/vocabulary.csv)
+**词典数据下载：** [vocabulary.csv](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/course-project/vocabulary.csv.zip)
 
