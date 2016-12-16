@@ -135,7 +135,8 @@
 ## 第九讲    12月9日/12月13日/12月16日    指针
 
 **课件下载：** 12月9日课件 [09-Pointer-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/09-Pointer-1.ppt),
-12月13日课件 [09-Pointer-2.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/09-Pointer-2.ppt)
+12月13日课件 [09-Pointer-2.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/09-Pointer-2.ppt),
+12月16日课件 [09-Pointer-3.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/09-Pointer-3.ppt)
 
 **源代码：** [simple.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/simple.c), [swap.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/swap.c)
 
