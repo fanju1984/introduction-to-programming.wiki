@@ -140,7 +140,7 @@
 12月20日课件 [09-Pointer-4.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/09-Pointer-4.ppt)
 
 **源代码：** [simple.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/simple.c), [swap.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/swap.c),
-[sorted_created.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/sorted_created.c)
+[sorted_create.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/sorted_create.c)
 
 **练习试题：** [Final_2015.pdf](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/assignments/Final_2015.pdf)
 
