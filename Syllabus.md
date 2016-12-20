@@ -134,6 +134,14 @@
 
 ## 第九讲    12月9日/12月13日/12月16日    指针
 
+本讲主要介绍C语言中的一项重要概念——指针，具体细分为以下几个部分：
+
+* 指针的基本使用
+* 指针与数组
+* 指针与字符串
+* 指针与函数
+* 指针与结构体
+
 **课件下载：** 12月9日课件 [09-Pointer-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/09-Pointer-1.ppt),
 12月13日课件 [09-Pointer-2.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/09-Pointer-2.ppt),
 12月16日课件 [09-Pointer-3.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/09-Pointer-3.ppt),
