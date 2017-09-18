@@ -150,20 +150,6 @@
 **源代码：** [simple.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/simple.c), [swap.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/swap.c),
 [sorted_create.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/sorted_create.c)
 
-**练习试题：** [Final_2015.pdf](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/assignments/Final_2015.pdf),
-[Midterm_2013.pdf](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/assignments/Midterm_2013.pdf)
-
-**源代码：** [pro01.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2015/pro01.c), 
-[pro02.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2015/pro02.c),
-[pro02_1.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2015/pro02_1.c),
-[pro03.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2015/pro03.c),
-[pro04_1.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2015/pro04_1.c),
-[pro05.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2015/pro05.c),
-[pro06.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2015/pro06.c)
-
-
-
-
 ## 课程项目    英文单词智能查询
 
 **课程项目介绍：** [CourseProject-Intro.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/course-project/CourseProject-Intro.ppt)
