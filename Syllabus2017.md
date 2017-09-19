@@ -34,3 +34,8 @@
 **源代码：** [first.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/first.c), [second.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/second.c), [third.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/third.c)
 
 **上机作业：**
+* 本周作业：
+- 熟悉开发环境IDE
+- 运行本节课中的first.c、second.c和third.c
+- 联系断点设置与程序的分步执行
+- 将third.c中的float类型改成int，测试输出结果并尝试解释（可选）
