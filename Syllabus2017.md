@@ -35,7 +35,7 @@
 
 **上机作业：**
 * 本周作业：
-- 熟悉开发环境IDE
-- 运行本节课中的first.c、second.c和third.c
-- 联系断点设置与程序的分步执行
-- 将third.c中的float类型改成int，测试输出结果并尝试解释（可选）
+  - 熟悉开发环境IDE
+  - 运行本节课中的first.c、second.c和third.c
+  - 联系断点设置与程序的分步执行
+  - 将third.c中的float类型改成int，测试输出结果并尝试解释（可选）
