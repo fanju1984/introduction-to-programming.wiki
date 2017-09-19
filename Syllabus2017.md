@@ -10,3 +10,10 @@
 * 教学计划与考核要求
 
 **课件下载:** [01-Introduction.ppt] (https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/01-Introduction.ppt)
+
+**工具使用:** 
+* [CodeBlocks](http://jingyan.baidu.com/article/f79b7cb37cce239145023e77.html)
+* [Dev C++](http://jingyan.baidu.com/article/fd8044fae80db55031137a07.html)
+
+**每天一小时编程** [YOJ](http://202.112.113.8/problemlist.php).
+
