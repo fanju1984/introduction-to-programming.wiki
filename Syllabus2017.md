@@ -17,3 +17,18 @@
 
 **每天一小时编程** [YOJ](http://202.112.113.8/problemlist.php).
 
+## 第二讲    9月23日    认识C语言与编程准备
+
+本讲通过简单的C语言程序实例，带领学生认识C语言，掌握C语言最基本的术语与结构，包括以下内容：
+* 认识C语言
+* 如何开始写C程序
+* C程序的基本结构
+* 认识C语言的基本数据类型
+
+
+**课件下载:** [02-Introducing-C.ppt] (https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/02-Introducing-C.ppt)
+
+**C语言要点总结Cheat Sheet：** [C Reference Card (ANSI) 2.2.pdf] (https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/refs/C%20Reference%20Card%20(ANSI)%202.2.pdf),
+ [C Reference Cheat Sheet by Ashlyn Black - Cheatography] (https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/refs/C%20Reference%20Cheat%20Sheet%20by%20Ashlyn%20Black%20-%20Cheatography.pdf)
+
+**源代码：** [hello.c] (https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/hello.c), [first.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/first.c), [second.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/second.c), [third.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/third.c)
