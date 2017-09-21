@@ -33,6 +33,42 @@
 
 **源代码：** [first.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/first.c), [second.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/second.c), [third.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/third.c)
 
+**注意问题：**
+* 建立项目时候的语言问题：
+  - 项目工程路径一定英文，不要出现中文（`有个别找不到路径在哪里`）
+  - 主体以C语言为主，最后写代码的文件应该是`main.c`；个别同学用的C++，那么应该是`main.cpp`（千万不要弄混淆）
+  - 不同语言的代码在开头引入的文件库不一样，
+  ```
+  _**C **_ 
+  #include <stdio.h>
+  #include <stdlib.h>
+  int main()
+  {
+    printf("Hello world!\n");
+    return 0;
+  }
+
+  _**C++ **_
+  #include <iostream>
+  using namespace std;
+  int main() {
+    cout << "hello world!" << endl;
+    return 0;
+  } 
+  ```
+* 编程时候的问题：
+  - 语法需要正确，一切都是英文（`千万不要引入中文符号`）
+  - 语句需要正确：（1）有个别地方多加了;（`return 0`后面忘记加;） （2）大小写不要写错（`if`写成了`If`）
+* 运行程序时候的问题：
+  - 一般软件（`CB` `Dev`）都有三个命令： Compile、Run、Compile & Run，执行的时候可以直接点击`Compile & Run`
+  - 报错时候，点击报错语句，在代码程序上会显示问题在哪一行，甚至error语句有时候还会告诉是什么错误
+* 其他问题：
+  - 软件不会用、下载不了（有同学成功的可以询问一下）
+  - 书上内容看不懂（多看看）
+  - ...
+
+* 第一次上机作业（9月21日检查）：
+
 **上机作业：**
 * 第一次上机作业（9月21日检查）：
   - 熟悉开发环境IDE
