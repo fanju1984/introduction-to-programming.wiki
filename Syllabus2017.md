@@ -33,7 +33,7 @@
 
 **源代码：** [first.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/first.c), [second.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/second.c), [third.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/third.c)
 
-**注意问题：**
+**遇到的问题：**
 * 建立项目时候的语言问题：
   - 项目工程路径一定英文，不要出现中文（`有个别找不到路径在哪里`）
   - 主体以C语言为主，最后写代码的文件应该是`main.c`；个别同学用的C++，那么应该是`main.cpp`（千万不要弄混淆）
