@@ -89,7 +89,7 @@
   - [YOJ](http://202.112.113.8/problemlist.php)习题编号1003 – 1011
   - 检查打分标准：10分制，按YOJ习题通过的比例打分
 
-## 第三讲    9月25日    数据与C语言
+## 第三讲    9月25日/9月27日    数据与C语言
 
 本讲主要给出作为C语言的程序员应该如何处理**数据**，具体细分为以下四个部分：
 * C语言的数据类型：介绍C语言针对整数、实数、字符等数据的表示与存储方法，并介绍了变量与常量的概念
@@ -98,3 +98,4 @@
 * 数据表示存与类型转换：介绍C语言数据存储和表示的标准，以及不同数据类型是如何转换的
 
 **课件下载：** 9月25日课件 [03-Data-And-C-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/03-Data-And-C-1.ppt)
+9月25日课件 [03-Data-And-C-2.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/03-Data-And-C-2.ppt)
