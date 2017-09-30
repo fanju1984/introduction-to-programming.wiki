@@ -104,8 +104,6 @@
 
 **课件下载:** [Dis01.ppt] (https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/Dis01.ppt)
 
-**测验题目下载:** [quiz-1.pdf] (https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/assignments/quiz-1.pdf)
-
 ## 第四讲    9月30日/10月9日/10月11日    C语言的控制语句
 
 本讲主要介绍作为C语言的程序员应该如何针对上讲介绍的**数据**进行控制操作，具体细分为以下三个部分：
