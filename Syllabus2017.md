@@ -102,7 +102,7 @@
 
 ## 习题课    9月30日    编码规范与上机问题分析
 
-**课件下载:** [Dis01.ppt] (https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/Dis01.ppt)
+**课件下载:** [Dis01.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/Dis01.ppt)
 
 ## 第四讲    9月30日/10月9日/10月11日    C语言的控制语句
 
@@ -113,5 +113,11 @@
 
 
 **课件下载：** 9月30日课件 [04-Control-Statement-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/04-Control-Statement-1.ppt), 10月9日课件 [04-Control-Statement-2.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/04-Control-Statement-2.ppt)
+
+**上机作业：**
+* 第三次上机作业（10月12日检查）：
+  - [YOJ](http://202.112.113.8/problemlist.php)习题编号1012 – 1019
+  - 检查打分标准：10分制，按YOJ习题通过的比例打分
+
 
 **源代码：** 计算分段（符号）函数代码 [piecewise_func.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/piecewise_func.c), 输入数字并加总 [summing.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/summing.c), 数列求和 [zeno.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/zeno.c)
