@@ -118,6 +118,7 @@
 * 第三次上机作业（10月12日检查）：
   - [YOJ](http://202.112.113.8/problemlist.php)习题编号1012 – 1014； 1016 - 1018
   - 检查打分标准：10分制，按YOJ习题通过的比例打分
+  - 其他安排：助教继续说一下调试方法，顺便说一下递归算法
 
 
 **源代码：** 计算分段（符号）函数代码 [piecewise_func.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/piecewise_func.c), 输入数字并加总 [summing.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/summing.c), 数列求和 [zeno.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/zeno.c)
