@@ -112,7 +112,7 @@
 * C语言的循环控制语句：介绍循环与条件程序结构的概念，并介绍C语言实现循环的语句格式
 
 
-**课件下载：** 9月30日课件 [04-Control-Statement-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/04-Control-Statement-1.ppt), 10月9日课件 [04-Control-Statement-2.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/04-Control-Statement-2.ppt)
+**课件下载：** 10月9日课件 [04-Control-Statement-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/04-Control-Statement-1.ppt), 10月11日课件 [04-Control-Statement-2.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/04-Control-Statement-2.ppt)
 
 **上机作业：**
 * 第三次上机作业（10月12日检查）：
