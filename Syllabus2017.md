@@ -141,7 +141,6 @@
 * 第三次上机作业（10月19日检查）：
   - [YOJ](http://202.112.113.8/problemlist.php)习题编号1019 – 1025
   - 检查打分标准：10分制，按YOJ习题通过的比例打分
-  - 其他安排：助教继续说一下调试方法，顺便说一下递归算法
 
 
 **源代码：** 输出字母金字塔 [loop_print.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/loop_print.c), 
