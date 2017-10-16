@@ -125,4 +125,27 @@
 
 **源代码：** 计算分段（符号）函数代码 [piecewise_func.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/piecewise_func.c), 输入数字并加总 [summing.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/summing.c), 数列求和 [zeno.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/zeno.c), 一个月的天数（Switch实现） [days_in_month.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/days_in_month.c), 冒泡排序代码 [bubble_sort.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/bubble_sort.c)
 
-**友学代码示例：** 1014 [pro14.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro14.c), 1016 [pro16.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro16.c), 1017 [pro17.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro17.c), 1018 [pro18.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro18.c)
+**友学代码示例：** [1014](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro14.c), [1016](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro16.c), [1017](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro17.c), [1018](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro18.c)
+
+## 第五讲    10月16日/10月18日    C的数据组织-数组
+
+本讲主要介绍作为C语言的重要数据组织方式**数组**，具体细分为以下几个部分：
+* 数组的概念、定义和初始化
+* 二维数组
+* 数组的排序问题
+* 筛法求素数
+
+**课件下载：** 10月16日课件 [05-Array-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/05-Array-1.ppt), 10月18日课件 [05-Array-2.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/05-Array-2.ppt)
+
+**上机作业：**
+* 第三次上机作业（10月19日检查）：
+  - [YOJ](http://202.112.113.8/problemlist.php)习题编号1019 – 1025
+  - 检查打分标准：10分制，按YOJ习题通过的比例打分
+  - 其他安排：助教继续说一下调试方法，顺便说一下递归算法
+
+
+**源代码：** 输出字母金字塔 [loop_print.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/loop_print.c), 
+教室分配代码 [classroom_assignment.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/classroom_assignment.c),
+冒泡排序代码 [bubble_sort.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/bubble_sort.c),
+选择排序代码 [select_sort.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/select_sort.c),
+插入排序代码 [insert_sort.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/insert_sort.c)
