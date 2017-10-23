@@ -138,8 +138,11 @@
 **课件下载：** 10月16日课件 [05-Array-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/05-Array-1.ppt), 10月18日课件 [05-Array-2.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/05-Array-2.ppt)
 
 **上机作业：**
-* 第三次上机作业（10月19日检查）：
+* 第四次上机作业（10月19日检查）：
   - [YOJ](http://202.112.113.8/problemlist.php)习题编号1019 – 1025
+  - 检查打分标准：10分制，按YOJ习题通过的比例打分
+* 第五次上机作业（10月26日检查）：
+  - [YOJ](http://202.112.113.8/problemlist.php)习题编号1026 – 1032
   - 检查打分标准：10分制，按YOJ习题通过的比例打分
 
 
