@@ -153,4 +153,5 @@
 插入排序代码 [insert_sort.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/insert_sort.c)
 
 **友学代码示例：** [1019](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro19.c), [1020](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro20.c), [1021](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro21.c), [1022](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro22.c), [1023](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro23.c), [1024](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro24.c), [1025](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro25.c)
+
 **友学上机问题总结：**[10.19](https://github.com/fanju1984/introduction-to-programming/tree/master/introduction-to-programming/yoj/10月19日上机问题总结.docx)
