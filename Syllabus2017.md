@@ -135,7 +135,7 @@
 * 数组的排序问题
 * 筛法求素数
 
-**课件下载：** 10月16日课件 [05-Array-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/05-Array-1.ppt), 10月18日课件 [05-Array-2.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/05-Array-2.ppt)
+**课件下载：** 10月16日课件 [05-Array-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/05-Array-1.ppt), 10月18日课件 [05-Array-2.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/05-Array-2.ppt), 10月25日课件 [05-Array-3.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/05-Array-3.ppt)
 
 **上机作业：**
 * 第四次上机作业（10月19日检查）：
@@ -150,7 +150,9 @@
 教室分配代码 [classroom_assignment.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/classroom_assignment.c),
 冒泡排序代码 [bubble_sort.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/bubble_sort.c),
 选择排序代码 [select_sort.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/select_sort.c),
-插入排序代码 [insert_sort.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/insert_sort.c)
+插入排序代码 [insert_sort.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/insert_sort.c)，
+扑克排序代码 [insert_sort.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/poker_sort.c)
+
 
 **友学代码示例：** [1019](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro19.c), [1020](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro20.c), [1021](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro21.c), [1022](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro22.c), [1023](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro23.c), [1024](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro24.c), [1025](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro25.c)
 
