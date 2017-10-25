@@ -151,7 +151,7 @@
 冒泡排序代码 [bubble_sort.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/bubble_sort.c),
 选择排序代码 [select_sort.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/select_sort.c),
 插入排序代码 [insert_sort.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/insert_sort.c)，
-扑克排序代码 [insert_sort.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/poker_sort.c)
+扑克排序代码 [poker_sort.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/poker_sort.c)
 
 
 **友学代码示例：** [1019](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro19.c), [1020](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro20.c), [1021](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro21.c), [1022](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro22.c), [1023](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro23.c), [1024](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro24.c), [1025](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro25.c)
