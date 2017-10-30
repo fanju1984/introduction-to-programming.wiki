@@ -166,7 +166,7 @@
 * 枚举、递推和递归
 * 函数的深入分析
 
-**课件下载：** 10月30日课件 [06-Function-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/201706-Function-1.ppt)
+**课件下载：** 10月30日课件 [06-Function-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/06-Function-1.ppt)
 
 **源代码：** 打印井号 [pound.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pound.c), 
 计算指数 [power.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/power.c),
