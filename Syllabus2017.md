@@ -168,8 +168,8 @@
 
 **源代码：** 打印井号 [pound.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pound.c), 
 计算指数 [power.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/power.c),
-计算指数 [swap1.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/swap1.c),
-计算指数 [swap2.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/swap2.c)
+交换函数-1 [swap1.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/swap1.c),
+交换函数-2 [swap2.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/swap2.c)
 
 * 第五次上机作业（11月2日检查）：[YOJ](http://202.112.113.8/problemlist.php)习题编号
   - 1026：迭代法、数据类型、计算精度
