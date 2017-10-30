@@ -158,3 +158,17 @@
 **友学代码示例：** [1019](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro19.c), [1020](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro20.c), [1021](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro21.c), [1022](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro22.c), [1023](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro23.c), [1024](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro24.c), [1025](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro25.c)
 
 **友学编程常见问题汇总：**[10.19](https://github.com/fanju1984/introduction-to-programming/tree/master/introduction-to-programming/yoj/10月19日上机问题总结.docx)
+
+## 第六讲    10月30日/11月1日    C语言的函数
+
+本讲主要介绍作为C语言的重要功能**函数**，具体细分为以下几个部分：
+* 函数的简单使用
+* 枚举、递推和递归
+* 函数的深入分析
+
+**课件下载：** 10月30日课件 [06-Function-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/201706-Function-1.ppt)
+
+**源代码：** 打印井号 [pound.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pound.c), 
+计算指数 [power.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/power.c),
+计算指数 [swap1.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/swap1.c),
+计算指数 [swap2.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/swap2.c)
