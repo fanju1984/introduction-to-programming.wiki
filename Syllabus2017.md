@@ -142,9 +142,7 @@
 * 第四次上机作业（10月19日检查）：
   - [YOJ](http://202.112.113.8/problemlist.php)习题编号1019 – 1025
   - 检查打分标准：10分制，按YOJ习题通过的比例打分
-* 第五次上机作业（10月26日检查）：
-  - [YOJ](http://202.112.113.8/problemlist.php)习题编号1026 – 1032
-  - 检查打分标准：10分制，按YOJ习题通过的比例打分
+
 
 
 **源代码：** 输出字母金字塔 [loop_print.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/loop_print.c), 
@@ -172,3 +170,15 @@
 计算指数 [power.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/power.c),
 计算指数 [swap1.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/swap1.c),
 计算指数 [swap2.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/swap2.c)
+
+* 第五次上机作业（11月2日检查）：[YOJ](http://202.112.113.8/problemlist.php)习题编号
+  - 1026：迭代法、数据类型、计算精度
+  - 1028：一维数组访问操作
+  - 1030：一维数组访问操作
+  - 1048：一维数组访问操作
+  - 1031：枚举法、逻辑表达式
+  - 1032：数组排序、二分查找
+  - 1045：二维数组计算操作
+  - 1047：结构数组、排序、次序统计
+  - 1049：统计、数组排序
+  - 1050：统计、数组排序
