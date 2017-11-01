@@ -164,7 +164,8 @@
 * 枚举、递推和递归
 * 函数的深入分析
 
-**课件下载：** 10月30日课件 [06-Function-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/06-Function-1.ppt)
+**课件下载：** 10月30日课件 [06-Function-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/06-Function-1.ppt),
+11月1日课件 [06-Function-2.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/06-Function-2.ppt)
 
 **源代码：** 打印井号 [pound.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pound.c), 
 计算指数 [power.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/power.c),
@@ -182,3 +183,7 @@
   - 1047：结构数组、排序、次序统计
   - 1049：统计、数组排序
   - 1050：统计、数组排序
+
+## 习题课    9月30日    输入与输出专题
+
+**课件下载:** [Dis02.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/Dis02.ppt)
