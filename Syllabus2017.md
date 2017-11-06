@@ -187,3 +187,8 @@
 ## 习题课    9月30日    输入与输出专题
 
 **课件下载:** [Dis02.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/Dis02.ppt)
+
+**往届期中试题下载：**
+
+  * [Midterm2016](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/exam/Midterm2016.pdf)
+  * [Midterm2013](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/exam/Midterm2013.pdf)
