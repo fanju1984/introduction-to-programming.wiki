@@ -195,5 +195,5 @@
   * [Midterm2016](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/exam/Midterm2016.pdf)
   * [Midterm2013](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/exam/Midterm2013.pdf)
 
-**C语言要点总结Cheat Sheet：** [C Reference Card (ANSI) 2.2.pdf] (https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/refs/C%20Reference%20Card%20(ANSI)%202.2.pdf),
- [C Reference Cheat Sheet by Ashlyn Black - Cheatography] (https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/refs/C%20Reference%20Cheat%20Sheet%20by%20Ashlyn%20Black%20-%20Cheatography.pdf)
+**C语言要点总结Cheat Sheet：** [C Reference Card (ANSI) 2.2.pdf](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/refs/C%20Reference%20Card%20(ANSI)%202.2.pdf),
+ [C Reference Cheat Sheet by Ashlyn Black - Cheatography](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/refs/C%20Reference%20Cheat%20Sheet%20by%20Ashlyn%20Black%20-%20Cheatography.pdf)
