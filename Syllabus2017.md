@@ -184,7 +184,7 @@
   - 1049：统计、数组排序
   - 1050：统计、数组排序
 
-**友学代码示例：** [1028](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/yoj1028.c), [1030](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/yoj1030.c), [1045](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/yoj1045.c), [1048](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/yoj1048.c), [1049](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/yoj1049.c), [1050](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/yoj1050.c)
+**友学代码示例：** [1028](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/yoj1028.cpp), [1030](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/yoj1030.cpp), [1045](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/yoj1045.cpp), [1048](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/yoj1048.cpp), [1049](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/yoj1049.cpp), [1050](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/yoj1050.cpp)
 
 ## 习题课    9月30日    输入与输出专题
 
