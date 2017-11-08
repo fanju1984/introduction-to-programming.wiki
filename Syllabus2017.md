@@ -178,7 +178,7 @@
 
 **查询日志分析源代码：**
 统计flu总频次[flu_trends.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/flu_trends.cpp), 
-按需输出月份[month_flu.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/month_flu.cpp),
+按序输出月份[month_flu.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/month_flu.cpp),
 分词[tokenize.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/tokenize.cpp),
 
 * 第五次上机作业（11月2日检查）：[YOJ](http://202.112.113.8/problemlist.php)习题编号
