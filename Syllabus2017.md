@@ -196,7 +196,7 @@
 **友学代码示例：** [1028](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/yoj1028.cpp), [1030](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/yoj1030.cpp), [1045](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/yoj1045.cpp), [1048](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/yoj1048.cpp), [1049](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/yoj1049.cpp), [1050](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/yoj1050.cpp)
 
 **友学编程常见问题汇总：**[11.2](https://github.com/fanju1984/introduction-to-programming/tree/master/introduction-to-programming/yoj/11月2日上机问题总结.docx)
-## 习题课    9月30日    输入与输出专题
+## 习题课    10月30日    输入与输出专题
 
 **课件下载:** [Dis02.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/Dis02.ppt)
 
@@ -209,3 +209,7 @@
 
 **C语言要点总结Cheat Sheet：** [C Reference Card (ANSI) 2.2.pdf](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/refs/C%20Reference%20Card%20(ANSI)%202.2.pdf),
  [C Reference Cheat Sheet by Ashlyn Black - Cheatography](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/refs/C%20Reference%20Cheat%20Sheet%20by%20Ashlyn%20Black%20-%20Cheatography.pdf)
+
+## 习题课    11月13日    专题分析
+
+**课件下载:** [Dis03.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/Dis03.ppt)
