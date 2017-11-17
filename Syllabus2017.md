@@ -214,4 +214,9 @@
 
 **课件下载:** [Dis03.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/Dis03.ppt)
 
+
 **友学编程常见问题汇总：**[11.9](https://github.com/fanju1984/introduction-to-programming/tree/master/introduction-to-programming/yoj/11月9日上机问题总结.docx)
+
+**期中试题（11月16日）下载：**
+
+  * [Midterm2017](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/exam/Midterm2017.pdf)
