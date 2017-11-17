@@ -221,4 +221,4 @@
 
 **期中试题（11月16日）下载：**
 
-  * [Midterm2017](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/exam/Midterm2017.pdf)
+  * [Midterm2017](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/exam/midterm2017.pdf)
