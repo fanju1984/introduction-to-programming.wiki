@@ -222,3 +222,15 @@
 **期中试题（11月16日）下载：**
 
   * [Midterm2017](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/exam/midterm2017.pdf)
+
+## 第七讲    11月20日/11月22日/11月27日    递归
+
+本讲主要介绍一种重要的编程方法——递归，具体细分为以下几个部分：
+* 递归初步
+* 递归的典型问题：查找与排序
+* 递归的其它问题
+
+**课件下载：** 11月20日课件 [07-Recursion-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/07-Recursion-1.ppt)
+
+**示例代码：**
+[hanoi.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/hanoi.cpp)
