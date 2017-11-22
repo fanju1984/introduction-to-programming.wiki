@@ -232,9 +232,9 @@
 * 递归的其它问题
 
 **课件下载：** 
-  * 11月20日课件 [07-Recursion-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/07-Recursion-1.ppt)
-  * 11月22日课件 [07-Recursion-2.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/07-Recursion-2.ppt)
-  * 11月27日课件 [07-Recursion-3.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/07-Recursion-3.ppt)
+  * 11月20日课件（递归初步） [07-Recursion-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/07-Recursion-1.ppt)
+  * 11月22日课件（递归分析工具——与或图） [07-Recursion-2.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/07-Recursion-2.ppt)
+  * 11月27日课件（递归典型问题——查找与排序） [07-Recursion-3.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/07-Recursion-3.ppt)
 
 **示例代码：**
 [hanoi.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/hanoi.cpp)
