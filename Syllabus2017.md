@@ -222,6 +222,15 @@
 **期中试题（11月16日）下载：**
 
   * [Midterm2017](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/exam/midterm2017.pdf)
+  * 期中试题示例程序：
+    * [分段函数](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/midterm2017/piecewise.cpp)
+    * [矩阵边界元素](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/midterm2017/edge.cpp)
+    * [共享单车停放](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/midterm2017/bicycle_parking.cpp)
+    * [深度神经网络](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/midterm2017/mlp.cpp)
+    * [班会时间](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/midterm2017/classmeeting.cpp)
+
+  * 友学示例程序：
+    * [谍中谍4](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/yoj1028.cpp)
 
 ## 第七讲    11月20日/11月22日/11月27日    递归
 
