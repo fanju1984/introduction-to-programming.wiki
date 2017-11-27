@@ -247,4 +247,7 @@
   * 11月29日课件（递归典型问题——查找与排序）[07-Recursion-4.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/07-Recursion-4.ppt)
 
 **示例代码：**
-[hanoi.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/hanoi.cpp)
+    * [汉诺塔](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/recursion/hanoi.cpp)
+    * [阶乘](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/recursion/fact.cpp)
+    * [斐波那契数列](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/recursion/fib.cpp)
+    * [斐波那契数列_带memo](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/recursion/fib_memo.cpp)
