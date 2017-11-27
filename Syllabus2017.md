@@ -230,7 +230,7 @@
     * [班会时间](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/midterm2017/classmeeting.cpp)
 
   * 友学示例程序：
-    * [谍中谍4](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/yoj1028.cpp)
+    * [谍中谍4](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/1064.c)
 
 ## 第七讲    11月20日/11月22日/11月27日    递归
 
