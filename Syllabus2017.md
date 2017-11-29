@@ -246,6 +246,9 @@
   * 11月27日课件（递归程序编写与执行）[07-Recursion-3.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/07-Recursion-3.ppt)
   * 11月29日课件（递归典型问题——查找与排序）[07-Recursion-4.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/07-Recursion-4.ppt)
 
+**递归程序调试介绍：**
+  * [汉诺塔程序调试](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/Hanoi_Debug.doc)
+
 **示例代码：**
 
   * [汉诺塔](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/recursion/hanoi.cpp)
