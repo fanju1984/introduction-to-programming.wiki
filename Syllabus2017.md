@@ -245,6 +245,7 @@
   * 11月22日课件（递归分析工具——与或图） [07-Recursion-2.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/07-Recursion-2.ppt)
   * 11月27日课件（递归程序编写与执行）[07-Recursion-3.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/07-Recursion-3.ppt)
   * 11月29日课件（递归典型问题——查找与排序）[07-Recursion-4.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/07-Recursion-4.ppt)
+  * 12月4日课件（递归典型问题——全排列、分数、八皇后）[07-Recursion-5.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/07-Recursion-5.ppt)
 
 **递归程序调试介绍：**
   * [汉诺塔程序调试](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/Hanoi_Debug.doc)
