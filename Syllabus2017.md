@@ -260,3 +260,6 @@
   * [分书问题](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/recursion/book_assign.cpp)
 
 # 课程大作业
+* [大作业说明文档](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/project/%E5%A4%A7%E4%BD%9C%E4%B8%9A%E4%BB%BB%E5%8A%A1V2.0.docx)
+* [样例数据](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/project/sample_sh_sz_A.csv.zip)
+* [大作业日程安排](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/project/CourseProject-Intro.pptx)
