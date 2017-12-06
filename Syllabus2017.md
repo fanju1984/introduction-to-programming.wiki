@@ -232,7 +232,7 @@
   * 友学示例程序：
     * [谍中谍4](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro64.c)
 
-## 第七讲    11月20日/11月22日/11月27日    递归
+## 第七讲    11月20日/11月22日/11月27日/12月6日    递归
 
 本讲主要介绍一种重要的编程方法——递归，具体细分为以下几个部分：
 * 递归初步
@@ -258,6 +258,10 @@
   * [斐波那契数列_带memo](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/recursion/fib_memo.cpp)
   * [全排列](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/recursion/perm.cpp)
   * [分书问题](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/recursion/book_assign.cpp)
+
+## 第八讲    12月6日    文件
+**课件下载：** 
+* 12月4日课件（文件操作函数）[08-File.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/08-File.ppt)
 
 # 课程大作业
 * [大作业说明文档](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/project/%E5%A4%A7%E4%BD%9C%E4%B8%9A%E4%BB%BB%E5%8A%A1V2.0.docx)
