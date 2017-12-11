@@ -262,6 +262,27 @@
 ## 第八讲    12月6日    文件
 **课件下载：** 
 * 12月4日课件（文件操作函数）[08-File.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/08-File.ppt)
+* 12月11日课件（文件操作函数）[08-File-new.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/08-File-new.ppt)
+
+## 第九讲    12月11日/12月13日/12月18日    指针
+
+本讲主要介绍C语言中的一项重要概念——指针，具体细分为以下几个部分：
+
+* 指针的基本使用
+* 指针与数组
+* 指针与字符串
+* 指针与函数
+* 指针与结构体
+
+**课件下载：** 
+  * 12月11日课件 [09-Pointer-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/09-Pointer-1.ppt),
+  * 预习课件 [09-Pointer-2.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/09-Pointer-2.ppt),
+  * 预习课件 [09-Pointer-3.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/09-Pointer-3.ppt),
+  * 预习课件 [09-Pointer-4.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/09-Pointer-4.ppt)
+
+**源代码：** [simple.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/simple.c), [swap.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/swap.c),
+[sorted_create.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/sorted_create.c)
+
 
 # 课程大作业
 * [大作业说明文档](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/project/%E5%A4%A7%E4%BD%9C%E4%B8%9A%E4%BB%BB%E5%8A%A1V2.0.docx)
