@@ -286,7 +286,7 @@
 
 **课件下载：** 
   * 12月11日课件 [09-Pointer-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/09-Pointer-1.ppt),
-  * 预习课件 [09-Pointer-2.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/09-Pointer-2.ppt),
+  * 12月13日课件 [09-Pointer-2.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/09-Pointer-2.ppt),
   * 预习课件 [09-Pointer-3.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/09-Pointer-3.ppt),
   * 预习课件 [09-Pointer-4.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/09-Pointer-4.ppt)
 
