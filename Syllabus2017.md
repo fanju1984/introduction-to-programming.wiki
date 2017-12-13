@@ -259,20 +259,20 @@
   * [全排列](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/recursion/perm.cpp)
   * [分书问题](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/recursion/book_assign.cpp)
 
-## 第八讲    12月6日    文件
-**课件下载：** 
-* 12月4日课件（文件操作函数）[08-File.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/08-File.ppt)
-* 12月11日课件（文件操作函数）[08-File-new.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/08-File-new.ppt)
-
-**作业示例代码**：
-
-**友学练习源代码：** 
+**递归第二次作业示例代码**：
 
   * [1069全排列问题](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro69.c)
   * [1074排列序号](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro74.c)
   * [1092二十四点](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro92.c)
   * [1086滑雪](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro86.c)
   * [1098摘桃子](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro98.c)
+
+## 第八讲    12月6日    文件
+**课件下载：** 
+* 12月4日课件（文件操作函数）[08-File.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/08-File.ppt)
+* 12月11日课件（文件操作函数）[08-File-new.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/08-File-new.ppt)
+
+
 
 ## 第九讲    12月11日/12月13日/12月18日    指针
 
