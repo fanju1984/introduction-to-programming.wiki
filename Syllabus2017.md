@@ -264,6 +264,16 @@
 * 12月4日课件（文件操作函数）[08-File.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/08-File.ppt)
 * 12月11日课件（文件操作函数）[08-File-new.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/08-File-new.ppt)
 
+**作业示例代码**：
+
+**友学练习源代码：** 
+
+  * [1069全排列问题](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro69.c)
+  * [1074排列序号](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro74.c)
+  * [1092二十四点](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro92.c)
+  * [1086滑雪](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro86.c)
+  * [1098摘桃子](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro98.c)
+
 ## 第九讲    12月11日/12月13日/12月18日    指针
 
 本讲主要介绍C语言中的一项重要概念——指针，具体细分为以下几个部分：
