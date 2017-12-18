@@ -290,8 +290,7 @@
   * 12月18日课件 [09-Pointer-3.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/09-Pointer-3.ppt),
   * 预习课件 [09-Pointer-4.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/09-Pointer-4.ppt)
 
-**pointer_string工程代码：**
-* [pointer_string](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/project/pointer_string.zip)
+**pointer_string工程代码：** [pointer_string](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/project/pointer_string.zip)
 
 **源代码：** [simple.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/simple.c), [swap.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/swap.c),
 [sorted_create.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/sorted_create.c)
