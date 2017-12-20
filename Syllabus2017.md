@@ -289,7 +289,7 @@
   * 12月13日课件 [指针与数组](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/09-Pointer-2.ppt),
   * 12月18日课件 [指针与字符串](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/09-Pointer-3.ppt),
   * 12月20日课件 [动态数组、指针与结构](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/09-Pointer-4.ppt),
-  * 自学课件 [指针与函数](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/09-Pointer-5.ppt)
+  * 自学课件 [指针与函数](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/09-Pointer-5.ppt)
 
 **pointer_string工程代码：** [pointer_string](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/project/pointer_string.zip)
 
