@@ -306,19 +306,19 @@
 * [大作业日程安排](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/project/CourseProject-Intro.pptx)
 * 分组情况：第一人为组长
 ```
-1 陶俊屹 黄伟杰 陈明骏 史梦婕 王菲荣
-2 王博文，薛钦亮，陕杰才，王芃，陈玮婧
-3 王子恺  黄靖云  陈雪昂   崔忆凡  顾珺涵
-4 张腾甘，王智琛、陆绿、李小可、李逸文
-5 卢浩宇，刘洋凡，李昕旸，窦雨杉，潘淑君。
-6 俞可盈 周念欣 刘雅妮 贾轶涵 夏婧睿
-7 张大方 何文宇 陈杨欢 胡榕珊 杜雪婷
-8 刘怡灿 李韦祎 黄觉 阙惠瑜 唐明明
+group1 陶俊屹 黄伟杰 陈明骏 史梦婕 王菲荣
+group2 王博文，薛钦亮，陕杰才，王芃，陈玮婧
+group3 王子恺  黄靖云  陈雪昂   崔忆凡  顾珺涵
+group4 张腾甘，王智琛、陆绿、李小可、李逸文
+group5 卢浩宇，刘洋凡，李昕旸，窦雨杉，潘淑君。
+group6 俞可盈 周念欣 刘雅妮 贾轶涵 夏婧睿
+group7 张大方 何文宇 陈杨欢 胡榕珊 杜雪婷
+group8 刘怡灿 李韦祎 黄觉 阙惠瑜 唐明明
 ```
 
 # 评测流程参考
 * [主文件eval.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2017/eval.cpp)
 * [函数头文件stock_analy.h](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2017/stock_analy.h)
 
-    通过`eval.cpp`中main函数的方法直接调用各小组提交的`stock_analy_[小组名].cpp`等其他文件，
+    通过`eval.cpp`中main函数的方法直接调用各小组提交的`stock_analy_group[第几组].cpp`等其他文件，
 按要求实现大作业要求的函数，同时可以在提交的文件中自定义方法和其他变量等，有问题及时沟通。
