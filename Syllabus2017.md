@@ -299,7 +299,7 @@
 ## 期末复习
 * 往届期末试题下载：
   * [Finalterm2016](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/exam/Finalterm2016.pdf)
-    * [DNA模糊匹配](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/finalterm2016/fuzzy_match.cpp)
+    * [DNA模糊匹配](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/finalterm2016/fuzzy_match.c)
 
 # 课程大作业
 * [大作业说明文档](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/project/CouseProjectV2.0.docx)
