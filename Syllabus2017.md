@@ -320,6 +320,5 @@
 * [主文件eval.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2017/eval.cpp)
 * [函数头文件stock_analy.h](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2017/stock_analy.h)
 
-通过`eval.cpp`中main函数的方法直接调用各小组提交的`stock_analy_[小组名].cpp`等其他文件，
+    通过`eval.cpp`中main函数的方法直接调用各小组提交的`stock_analy_[小组名].cpp`等其他文件，
 按要求实现大作业要求的函数，同时可以在提交的文件中自定义方法和其他变量等，有问题及时沟通。
-
