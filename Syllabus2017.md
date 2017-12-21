@@ -304,3 +304,14 @@
 * [大作业说明文档](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/project/CouseProjectV2.0.docx)
 * [样例数据](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/project/sample_sh_sz_A.csv.zip)
 * [大作业日程安排](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/project/CourseProject-Intro.pptx)
+* 分组情况：第一人为组长
+```
+1 陶俊屹 黄伟杰 陈明骏 史梦婕 王菲荣
+2 王博文，薛钦亮，陕杰才，王芃，陈玮婧
+3 王子恺  黄靖云  陈雪昂   崔忆凡  顾珺涵
+4 张腾甘，王智琛、陆绿、李小可、李逸文
+5 卢浩宇，刘洋凡，李昕旸，窦雨杉，潘淑君。
+6 俞可盈 周念欣 刘雅妮 贾轶涵 夏婧睿
+7 张大方 何文宇 陈杨欢 胡榕珊 杜雪婷
+8 刘怡灿 李韦祎 黄觉 阙惠瑜 唐明明
+```
