@@ -296,6 +296,9 @@
 **源代码：** [simple.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/simple.c), [swap.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/swap.c),
 [sorted_create.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/sorted_create.c)
 
+## 期末复习
+* 往届期末试题下载：
+  * [Finalterm2016](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/exam/Finalterm2016.pdf)
 
 # 课程大作业
 * [大作业说明文档](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/project/CouseProjectV2.0.docx)
