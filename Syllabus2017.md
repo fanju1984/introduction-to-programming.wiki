@@ -305,6 +305,8 @@
     * [整数乘法](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/finalterm2016/pro04.c)
     * [黄页建立](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/finalterm2016/pro05.c)
     * [DNA模糊匹配](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/finalterm2016/fuzzy_match.c)
+* [Finalterm2015](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/exam/Finalterm2015.pdf)
+* [Finalterm2014](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/exam/Finalterm2014.pdf)
 
 * 期末复习：
   * [Dis04.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/Dis04.ppt)
