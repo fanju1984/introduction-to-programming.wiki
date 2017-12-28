@@ -330,6 +330,11 @@ group8 刘怡灿 李韦祎 黄觉 阙惠瑜 唐明明
 # 评测流程参考
 * [主文件eval.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2017/eval.cpp)
 * [函数头文件stock_analy.h](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2017/stock_analy.h)
+* 助教评测`stock_analy.h`的函数，老师验收系统展示，有亮点的地方请展示出来，可以作为附加分
+* 期末上机注意参考2014-2016期末习题、最后的PPT练习、老师最后的上课内容
 
     通过`eval.cpp`中main函数的方法直接调用各小组提交的`stock_analy_group[第几组].cpp`等其他文件，
 按要求实现大作业要求的函数，同时可以在提交的文件中自定义方法和其他变量等，有问题及时沟通。
+
+# 大作业文档
+  按照文档要求在验收大作业之后提交报告
