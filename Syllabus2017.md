@@ -305,7 +305,15 @@
     * [整数乘法](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/finalterm2016/pro04.c)
     * [黄页建立](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/finalterm2016/pro05.c)
     * [DNA模糊匹配](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/finalterm2016/fuzzy_match.c)
+
 * [Finalterm2015](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/exam/Finalterm2015.pdf)
+    * [pro01.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/finalterm2015/pro01.c)
+    * [pro02.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/finalterm2015/pro02.c)
+    * [pro03.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/finalterm2015/pro03.c)
+    * [pro04.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/finalterm2015/pro04.c)
+    * [pro05.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/finalterm2015/pro05.c)
+    * [pro06.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/finalterm2015/pro06.c)
+
 * [Finalterm2014](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/exam/Finalterm2014.pdf)
 
 * 期末复习：
