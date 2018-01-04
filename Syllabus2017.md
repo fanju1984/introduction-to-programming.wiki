@@ -347,7 +347,7 @@ group8 刘怡灿 李韦祎 黄觉 阙惠瑜 唐明明
 # 评测所用文件
   * [评测数据](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/project/data2016.zip)
   * 答辩次序：王子恺组、卢浩宇组、王博文组、俞可盈组、刘怡灿组、陶俊屹组、张腾甘组、张大方组。每组15+5分钟。
-  * 大作业报告（1月10日晚上23:55在Unicourse+提交）：文档+代码压缩包
+  * 大作业报告（1月10日晚上23:55在[Unicourse+](http://obe.ruc.edu.cn/index/index/index.html)提交）：文档+代码压缩包
     * [示例文档1](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/project/SampleDoc1.pdf)
     * [示例文档2](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/project/SampleDoc2.pdf)
   * [评测检查单](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/project/EvalForm.doc)
