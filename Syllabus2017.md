@@ -318,6 +318,13 @@
 
 * 期末复习：
   * [Dis04.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/Dis04.ppt)
+* 2017年期末考试示例程序
+  * [分类统计](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2017/statistics.cpp)
+  * [循环链表](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2017/linked.cpp)
+  * [日期识别](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2017/date.cpp)
+  * [空间位置搜索](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2017/space_loc.cpp)
+  * [括号匹配检查](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2017/bracket.cpp)
+  * [排列问题](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2017/pro06.cpp)
 
 # 课程大作业
 * [大作业说明文档](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/project/CouseProjectV2.0.docx)
