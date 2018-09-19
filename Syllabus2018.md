@@ -12,3 +12,79 @@
 * 教学计划与考核要求
 
 **课件下载:** [01-Introduction.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/01-Introduction.ppt)
+
+**工具使用:** 
+* [CodeBlocks](http://jingyan.baidu.com/article/f79b7cb37cce239145023e77.html)
+* [Dev C++](http://jingyan.baidu.com/article/fd8044fae80db55031137a07.html)
+
+**每天一小时编程** [YOJ](http://202.112.113.8/problemlist.php).
+
+## 第二讲    9月23日    认识C语言与编程准备
+
+本讲通过简单的C语言程序实例，带领学生认识C语言，掌握C语言最基本的术语与结构，包括以下内容：
+* 认识C语言
+* 如何开始写C程序
+* C程序的基本结构
+
+**课件下载:** [02-Introducing-C.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/02-Introducing-C.ppt)
+
+**C语言要点总结Cheat Sheet：** [C Reference Card (ANSI) 2.2.pdf](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/refs/C%20Reference%20Card%20(ANSI)%202.2.pdf),
+ [C Reference Cheat Sheet by Ashlyn Black - Cheatography](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/refs/C%20Reference%20Cheat%20Sheet%20by%20Ashlyn%20Black%20-%20Cheatography.pdf)
+
+**源代码：** [first.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/first.c), [second.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/second.c), [third.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/third.c)
+
+**遇到的问题：**
+* 建立项目时候的语言问题：
+  - 项目工程路径一定英文，不要出现中文（`有个别找不到路径在哪里`）
+  - 主体以C语言为主，最后写代码的文件应该是`main.c`；个别同学用的C++，那么应该是`main.cpp`（千万不要弄混淆）
+  - 不同语言的代码在开头引入的文件库不一样，
+  ```
+    C 
+  #include <stdio.h>
+  #include <stdlib.h>
+  int main()
+  {
+    printf("Hello world!\n");
+    return 0;
+  }
+
+    C++
+  #include <iostream>
+  using namespace std;
+  int main() {
+    cout << "hello world!" << endl;
+    return 0;
+  } 
+  ```
+* 编程时候的问题：
+  - 语法需要正确，一切都是英文（`千万不要引入中文符号`）
+  - 语句需要正确：（1）有个别地方多加了;（`return 0`后面忘记加;） （2）大小写不要写错（`if`写成了`If`）
+* 运行程序时候的问题：
+  - 一般软件（`CB` `Dev`）都有三个命令： Compile、Run、Compile & Run，执行的时候可以直接点击`Compile & Run`
+  - 报错时候，点击报错语句，在代码程序上会显示问题在哪一行，甚至error语句有时候还会告诉是什么错误
+* 其他问题：
+  - 软件不会用、下载不了（有同学成功的可以询问一下）
+  - 书上内容看不懂（多看看）
+  - ...
+
+**上机作业：**
+* 第一次上机作业（9月19日检查）：
+  - 熟悉开发环境IDE
+  - 运行本节课中的first.c、second.c和third.c
+  - 完成断点设置与程序的分步执行
+  - 将third.c中的float类型改成int，测试输出结果并尝试解释（可选）
+  - 检查打分标准：10分制，按完成内容的比例打分（可选题不算成绩）
+* 第二次上机作业（9月26日检查）：
+  - [YOJ](http://202.112.113.8/problemlist.php)习题编号1003 – 1011
+  - 检查打分标准：10分制，按YOJ习题通过的比例打分
+
+## 第三讲    9月25日/9月27日    数据与C语言
+
+本讲主要给出作为C语言的程序员应该如何处理**数据**，具体细分为以下四个部分：
+* C语言的数据类型：介绍C语言针对整数、实数、字符等数据的表示与存储方法，并介绍了变量与常量的概念
+* C语言的格式化输入输出：介绍C的程序员如何将输入从IO设备输入以及输出
+* C语言的运算符和表达式：介绍数据是如何进行操作的
+* 数据表示存与类型转换：介绍C语言数据存储和表示的标准，以及不同数据类型是如何转换的
+
+**课件下载：** 9月25日课件 [03-Data-And-C-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/03-Data-And-C-1.ppt)
+9月27日课件 [03-Data-And-C-2.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/03-Data-And-C-2.ppt)
