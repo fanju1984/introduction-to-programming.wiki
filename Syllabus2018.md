@@ -92,5 +92,5 @@
 * 数据表示存与类型转换：介绍C语言数据存储和表示的标准，以及不同数据类型是如何转换的
 
 **课件下载：** 
-* 9月19日课件 [03-Data-And-C-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/03-Data-And-C-1.ppt)
+* 9月19日课件 [03-Data-And-C-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/03-Data-And-C-1.ppt) [已更新！]
 * 9月27日课件 [03-Data-And-C-2.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/03-Data-And-C-2.ppt)
