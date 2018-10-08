@@ -98,3 +98,24 @@
 **示例代码：**
 [sample_code_3.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/sample_code_3.cpp)
 
+## 第四讲    9月30日/10月9日/10月11日    C语言的控制语句
+
+本讲主要介绍作为C语言的程序员应该如何针对上讲介绍的**数据**进行控制操作，具体细分为以下三个部分：
+* 逻辑思维与计算机解题：侧重引导学生将真实问题转换为逻辑操作，掌握枚举法，并利用循环语句实现。
+* C语言的分支控制语句：介绍分支与条件程序结构的概念、逻辑表达式、N-S图表示法，并介绍C语言实现分支的三种语句格式
+* C语言的循环控制语句：介绍循环与条件程序结构的概念，并介绍C语言实现循环的语句格式
+
+
+**课件下载：** 
+
+* 10月8日课件 [04-Control-Statement-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/04-Control-Statement-1.ppt)
+* 10月10日课件 [04-Control-Statement-2.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/04-Control-Statement-2.ppt)
+
+**示例代码：**
+[sample_code_4.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/sample_code_4.cpp)
+
+
+**上机作业：**
+* 第三次上机作业（10月17日检查）：
+  - [YOJ](http://202.112.113.8/problemlist.php)习题编号1012 – 1014； 1016 - 1018
+  - 检查打分标准：10分制，按YOJ习题通过的比例打分
