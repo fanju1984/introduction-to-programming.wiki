@@ -115,7 +115,7 @@
 * [sample_code_4.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/sample_code_4.cpp)
 * 计算分段（符号）函数代码 [func.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/func.c)
 * 输入数字并加总 [summing.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/summing.c)
-* 最小公倍数[lct.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/lct.cpp)
+* 最小公倍数[lcm.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/lcm.cpp)
 * 数列求和 [zeno.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/zeno.c)
 * 一个月的天数（Switch实现） [days_in_month.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/days_in_month.c)
 * 冒泡排序代码 [bubble_sort.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/bubble_sort.c)
