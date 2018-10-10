@@ -118,7 +118,7 @@
 * 最小公倍数[lct.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/lct.c)
 * 数列求和 [zeno.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/zeno.c)
 * 一个月的天数（Switch实现） [days_in_month.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/days_in_month.c)
-*冒泡排序代码 [bubble_sort.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/bubble_sort.c)
+* 冒泡排序代码 [bubble_sort.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/bubble_sort.c)
 
 **上机作业：**
 * 第三次上机作业（10月17日检查）：
