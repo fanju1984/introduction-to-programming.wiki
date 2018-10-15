@@ -123,7 +123,7 @@
 * 斐波那契数列 [fib.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/fib.cpp)
 * 统计元音字母 [vowel.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/vowel.cpp)
 * 迭代法做二进制转十进制 [num_sys.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/num_sys.cpp)
-* 分配教师 [classroom.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/classroom.cpp)
+* 分配教室 [classroom.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/classroom.cpp)
 
 
 * 冒泡排序代码 [bubble_sort.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/bubble_sort.c)
