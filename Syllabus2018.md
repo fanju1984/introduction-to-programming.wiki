@@ -109,7 +109,7 @@
 **课件下载：** 
 
 * 10月8日课件 [04-Control-Statement-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/04-Control-Statement-1.ppt)
-* 10月10日课件 [04-Control-Statement-2.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/04-Control-Statement-2.ppt)[已更新！]
+* 10月10日课件 [04-Control-Statement-2.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/04-Control-Statement-2.ppt)[**已更新！**]
 
 **示例代码：**
 * [sample_code_4.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/sample_code_4.cpp)
@@ -118,6 +118,14 @@
 * 最小公倍数[lcm.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/lcm.cpp)
 * 数列求和 [zeno.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/zeno.c)
 * 一个月的天数（Switch实现） [days_in_month.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/days_in_month.c)
+* 10086客服（Switch实现） [switch10086.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/switch10086.cpp)
+* 打印字母金字塔 [pyramid.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pyramid.cpp)
+* 斐波那契数列 [fib.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/fib.cpp)
+* 统计元音字母 [vowel.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/vowel.cpp)
+* 迭代法做二进制转十进制 [num_sys.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/num_sys.cpp)
+* 分配教师 [classroom.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/classroom.cpp)
+
+
 * 冒泡排序代码 [bubble_sort.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/bubble_sort.c)
 
 **上机作业：**
