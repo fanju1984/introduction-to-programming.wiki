@@ -144,9 +144,9 @@
 
 **课件下载：** 
 
-*10月17日课件 [05-Array-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/05-Array-1.ppt)
-*10月17日课件 [05-Array-2.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/05-Array-2.ppt)
-*10月22日课件 [05-Array-3.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/05-Array-3.ppt)
+* 10月17日课件 [05-Array-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/05-Array-1.ppt)
+* 10月17日课件 [05-Array-2.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/05-Array-2.ppt)
+* 10月22日课件 [05-Array-3.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/05-Array-3.ppt)
 
 **上机作业：**
 * 第四次上机作业（10月24日检查）：
