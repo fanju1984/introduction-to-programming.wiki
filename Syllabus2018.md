@@ -140,13 +140,11 @@
 * 二维数组
 * 数组的排序问题
 * 筛法求素数
-* 结构与结构数组
 
 **课件下载：** 
 
 * 10月17日课件 [05-Array-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/05-Array-1.ppt)
 * 10月17日课件 [05-Array-2.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/05-Array-2.ppt)
-* 10月22日课件 [05-Array-3.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/05-Array-3.ppt)
 
 **上机作业：**
 * 第四次上机作业（10月24日检查）：
@@ -161,3 +159,28 @@
 选择排序代码 [select_sort.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/select_sort.c),
 插入排序代码 [insert_sort.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/insert_sort.c)，
 扑克排序代码 [poker_sort.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/poker_sort.c)
+
+## 第六讲    10月24日/10月29日    函数与模块化编程
+
+本讲主要介绍作为C语言的重要功能**函数**，具体细分为以下几个部分：
+* 函数的简单使用
+* 模块化编程示例
+
+
+**课件下载：** 
+
+* 10月24日课件 [06-Function-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/06-Simple-Func.ppt)
+
+
+**源代码：** 
+
+* 打印井号 [pound.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pound.c), 
+* 计算指数 [power.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/power.c),
+* 交换函数-1 [swap1.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/swap1.c),
+* 交换函数-2 [swap2.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/swap2.c)
+
+**上机作业：**
+* 第五次上机作业（10月24日检查）：
+  - [YOJ](http://202.112.113.8/problemlist.php)习题编号1026 – 1032
+  - 检查打分标准：10分制，按YOJ习题通过的比例打分
+
