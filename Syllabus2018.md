@@ -180,7 +180,7 @@
 * 交换函数-2 [swap2.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/swap2.c)
 
 **上机作业：**
-* 第五次上机作业（10月24日检查）：
+* 第五次上机作业（11月2日17:00之前做完，助教会在友学检查）：
   - [YOJ](http://202.112.113.8/problemlist.php)习题编号1026 – 1032
   - 检查打分标准：10分制，按YOJ习题通过的比例打分
 
