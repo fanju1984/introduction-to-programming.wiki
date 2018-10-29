@@ -169,7 +169,7 @@
 
 **课件下载：** 
 
-* 10月24日课件 [06-Function-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/06-Simple-Func.ppt)
+* 10月24日课件 [06-Function-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/06-Simple-Func.ppt)[已更新！]
 
 
 **源代码：** 
