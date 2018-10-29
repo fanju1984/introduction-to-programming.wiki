@@ -178,6 +178,10 @@
 * 计算指数 [power.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/power.c),
 * 交换函数-1 [swap1.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/swap1.c),
 * 交换函数-2 [swap2.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/swap2.c)
+* 扑克排序代码 [poker_sort.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/poker_sort.cpp)
+* 基因排序代码 [gene.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/gene.c)
+
+
 
 **上机作业：**
 * 第五次上机作业（11月2日17:00之前做完，助教会在友学检查）：
