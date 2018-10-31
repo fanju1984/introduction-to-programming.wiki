@@ -191,3 +191,7 @@
 **C语言要点总结Cheat Sheet：** 
 * [C Reference Card (ANSI) 2.2.pdf](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/refs/C%20Reference%20Card%20(ANSI)%202.2.pdf)
 * [C Reference Cheat Sheet by Ashlyn Black - Cheatography](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/refs/C%20Reference%20Cheat%20Sheet%20by%20Ashlyn%20Black%20-%20Cheatography.pdf)
+
+## 专题研讨    10月31日    输入输出与数组操作
+
+**课件下载:** [Dis01.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/Dis01.ppt)
