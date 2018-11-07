@@ -97,6 +97,7 @@
 
 **示例代码：**
 [sample_code_3.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/sample_code_3.cpp)
+[cast_precision.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/cast_precision.c)
 
 ## 第四讲    9月30日/10月9日/10月11日    C语言的控制语句
 
