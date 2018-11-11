@@ -201,7 +201,7 @@
 
 **往年试题：**
 * [2017年度期中考试](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/exam/midterm2017.pdf)
-* [2017年期中考试参考程序](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/midterm2017/)
+** [**2017年期中考试参考程序**](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/midterm2017/)
 * [2016年度期中考试](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/exam/Midterm2016.pdf)
 * [2015年度期中考试](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/exam/Midterm2015.pdf)
 
