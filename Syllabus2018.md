@@ -223,4 +223,4 @@
 * 递归的其它问题
 
 **课件下载:** 
-* [2018/08-Function-Revisited.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/2018/08-Function-Revisited-1.ppt)
+* [08-Function-Revisited.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/08-Function-Revisited-1.ppt)
