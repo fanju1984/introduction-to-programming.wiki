@@ -212,3 +212,15 @@
 
 **课件下载:** 
 * [07-Struct.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/07-Struct.ppt)
+
+## 第八讲    11月14日    函数的深入理解与递归问题
+
+本讲主要介绍作为C语言的重要功能**函数**的深入理解部分，具体细分为以下几个部分：
+* 字符串与字符函数
+* 递归初步
+* 递归分析工具——与或图
+* 递归的典型问题：查找与排序
+* 递归的其它问题
+
+**课件下载:** 
+* [2018/08-Function-Revisited.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/2018/08-Function-Revisited-1.ppt)
