@@ -201,10 +201,12 @@
 * [Dis03.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/Dis03.ppt)[已更新！]
 
 **往年试题：**
+* [2018年度期中考试](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/exam/midterm2018.pdf)
+* [**2018年期中考试参考程序**](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/midterm2018/)
 * [2017年度期中考试](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/exam/midterm2017.pdf)
-  * [**2017年期中考试参考程序**](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/midterm2017/)
+* [**2017年期中考试参考程序**](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/midterm2017/)
 * [2016年度期中考试](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/exam/Midterm2016.pdf)
-  * [**2016年期中考试参考程序**](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/midterm2016/)
+* [**2016年期中考试参考程序**](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/midterm2016/)
 * [2015年度期中考试](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/exam/Midterm2015.pdf)
   * [**2015年期中考试参考程序**](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/midterm2015/)
 
