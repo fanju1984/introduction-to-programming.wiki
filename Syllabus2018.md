@@ -228,6 +228,8 @@
 * [08-Function-Revisited.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/08-Function-Revisited-1.ppt)
 * [08-Function-Recursion-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/08-Function-Recursion-1.ppt)
 * [08-Function-Recursion-2.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/08-Function-Recursion-2.ppt)
+* [08-Function-Recursion-3.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/08-Function-Recursion-3.ppt)
+
 
 **友学提交作业：**
 * 第六次作业（11月28日17:00之前做完，友学的“作业”板块提交）：
