@@ -232,7 +232,7 @@
 
 
 **友学提交作业：**
-* 第六次作业（11月28日17:00之前做完，友学的“作业”板块提交）：
+* 第六次作业（11月28日23:55之前做完，友学的“作业”板块提交）：
   - 以小组为单位完成（如小组有调整，尽快报给助教）
   - 下载答题模板：[Template20181121.doc](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/Template20181121.doc)
 
