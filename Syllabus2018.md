@@ -228,13 +228,18 @@
 * [08-Function-Revisited.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/08-Function-Revisited-1.ppt)
 * [08-Function-Recursion-1.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/08-Function-Recursion-1.ppt)
 * [08-Function-Recursion-2.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/08-Function-Recursion-2.ppt)
-* [08-Function-Recursion-3.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/08-Function-Recursion-3.ppt)
+* [08-Function-Recursion-3.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/08-Function-Recursion-3.ppt)【已更新】
 
 
 **友学提交作业：**
 * 第六次作业（11月28日17:00之前做完，友学的“作业”板块提交）：
   - 以小组为单位完成（如小组有调整，尽快报给助教）
   - 下载答题模板：[Template20181121.doc](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/Template20181121.doc)
+
+**友学提交作业：**
+* 第七次作业（12月5日21:00之前做完，友学的提交）：
+  - [YOJ](http://202.112.113.8/problemlist.php)习题编号1030, 1065, 1069, 1074, 1155 （使用两种递归方法求解）
+  - 检查打分标准：10分制，按YOJ习题通过的比例打分
 
 
 **源代码：** 
