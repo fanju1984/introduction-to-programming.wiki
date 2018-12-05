@@ -245,3 +245,39 @@
 
 **源代码：** 
 * 汉诺塔 [hanoi.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/hanoi.cpp) 
+
+
+## 第九讲    指针
+
+本讲主要介绍C语言中的一项重要概念——指针，具体细分为以下几个部分：
+
+* 指针的基本使用
+* 指针与数组
+* 指针与字符串
+* 指针与函数
+* 指针与结构体
+
+**课件下载：** 
+  * 12月5日课件 [指针基本操作](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/09-Pointer-1.ppt)
+
+
+**pointer_string工程代码：** [pointer_string](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/project/pointer_string.zip)
+
+**源代码：** [simple.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/simple.c), [swap.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/swap.c),
+[sorted_create.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/sorted_create.c)
+
+# 课程大作业
+* [大作业Kick-Off课件](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/course-project/2018/CourseProject-Intro.ppt)
+* [大作业详细需求文档](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/course-project/2018/CourseProject2018.docx)
+* [大作业工程模板](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/course-project/2018/stock2018/)
+* 分组情况：第一人为组长
+```
+group1 
+group2 
+group3 
+group4 
+group5 
+group6 
+group7 
+group8 
+```
