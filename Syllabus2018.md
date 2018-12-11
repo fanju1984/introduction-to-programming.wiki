@@ -244,8 +244,12 @@
 
 
 **源代码：** 
-* 汉诺塔 [hanoi.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/hanoi.cpp) 
-
+  * 汉诺塔 [hanoi.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/hanoi.cpp) 
+  * [1069全排列问题](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro69.c)
+  * [1074排列序号](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro74.c)
+  * [1092二十四点](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro92.c)
+  * [1086滑雪](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro86.c)
+  * [1098摘桃子](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/pro98.c)
 
 ## 第九讲    指针
 
@@ -259,12 +263,16 @@
 
 **课件下载：** 
   * 12月5日课件 [指针基本操作](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/09-Pointer-1.ppt)
-
+  * 12月10日课件 [指针的深入理解](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/09-Pointer-2.ppt)
+  * 12月10日课件 [文件处理](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/10-File.ppt)
 
 **pointer_string工程代码：** [pointer_string](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/project/pointer_string.zip)
 
-**源代码：** [simple.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/simple.c), [swap.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/swap.c),
-[sorted_create.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/sorted_create.c)
+**源代码：** 
+ * [basic_ptr.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/simple.c)
+ * [simple.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/simple.c), 
+ * [swap.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/swap.c),
+ * [sorted_create.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/sorted_create.c)
 
 # 课程大作业
 * [大作业Kick-Off课件](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/course-project/2018/CourseProject-Intro.ppt)
