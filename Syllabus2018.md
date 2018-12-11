@@ -269,7 +269,7 @@
 **pointer_string工程代码：** [pointer_string](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/project/pointer_string.zip)
 
 **源代码：** 
- * [basic_ptr.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/simple.c)
+ * [basic_ptr.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/basic_ptr.c)
  * [simple.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/simple.c), 
  * [swap.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/swap.c),
  * [sorted_create.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/sorted_create.c)
