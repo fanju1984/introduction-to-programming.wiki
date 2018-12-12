@@ -265,11 +265,13 @@
   * 12月5日课件 [指针基本操作](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/09-Pointer-1.ppt)
   * 12月10日课件 [指针的深入理解](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/09-Pointer-2.ppt)
   * 12月10日课件 [文件处理](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/10-File.ppt)
+   * 12月12日课件 [指针与字符串](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/09-Pointer-3.ppt)
 
 **pointer_string工程代码：** [pointer_string](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/project/pointer_string.zip)
 
 **源代码：** 
  * [basic_ptr.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/basic_ptr.c)
+ * [str_ptr.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/str_ptr.cpp)
  * [simple.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/simple.c), 
  * [swap.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/swap.c),
  * [sorted_create.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/sorted_create.c)
