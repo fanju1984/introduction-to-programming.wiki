@@ -266,10 +266,12 @@
   * 12月10日课件 [指针的深入理解](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/09-Pointer-2.ppt)
   * 12月10日课件 [文件处理](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/10-File.ppt)
    * 12月12日课件 [指针与字符串](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/09-Pointer-3.ppt)【已更新！】
+   * 12月19日课件 [指针数组、指针与动态数组](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/09-Pointer-4.ppt)
 
 **pointer_string工程代码：** [pointer_string](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2017/project/pointer_string.zip)
 
 **源代码：** 
+ * [dynamic_malloc.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/dynamic_malloc.cpp)【动态内存分配】
  * [ptr_simple_str.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/ptr_simple_str.cpp)【字符串函数：strstr, strtok等】
  * [basic_ptr.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/basic_ptr.c)
  * [str_ptr.cpp](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/str_ptr.cpp)
