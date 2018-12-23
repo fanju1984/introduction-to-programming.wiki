@@ -304,3 +304,9 @@ group8
 group9
 李天行 李婧玚 张明怡 郭小艺 辜子惠
 ```
+## 期末复习
+* 往届期末试题下载：
+  * [Finalterm2016](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/exam/Finalterm2016.pdf)
+  * [Finalterm2015](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/exam/Finalterm2015.pdf)
+  * [Finalterm2014](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/exam/Finalterm2014.pdf)
+* 2017年期末考试示例程序
