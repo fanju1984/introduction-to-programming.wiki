@@ -307,6 +307,7 @@ group9
 ```
 ## 期末复习
 * 往届期末试题下载：
+  * [Finalterm2017](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/exam/Finalterm2017.pdf)
   * [Finalterm2016](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/exam/Finalterm2016.pdf)
   * [Finalterm2015](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/exam/Finalterm2015.pdf)
   * [Finalterm2014](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/exam/Finalterm2014.pdf)
