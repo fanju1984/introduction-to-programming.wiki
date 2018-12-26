@@ -282,7 +282,6 @@
 
 # 课程大作业
 * [大作业Kick-Off课件](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/course-project/2018/CourseProject-Intro.ppt)
-* [大作业详细需求文档](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/course-project/2018/CourseProject2018.docx)
 * [大作业详细需求文档](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/course-project/2018/CourseProject2018-20181226.pdf)【2018-12-26已更新】
 * [大作业工程文件夹](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/course-project/2018/stock2018/)【[压缩包整体下载](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/course-project/2018/stock2018_for_Dev.zip)】
 * 分组情况：第一人为组长
