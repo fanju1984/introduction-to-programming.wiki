@@ -312,3 +312,9 @@ group9
   * [Finalterm2015](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/exam/Finalterm2015.pdf)
   * [Finalterm2014](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/exam/Finalterm2014.pdf)
 * 2017年期末考试示例程序
+  * [分类统计](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2017/statistics.cpp)
+  * [循环链表](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2017/linked.cpp)
+  * [日期识别](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2017/date.cpp)
+  * [空间位置搜索](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2017/space_loc.cpp)
+  * [括号匹配检查](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2017/bracket.cpp)
+  * [排列问题](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2017/pro06.cpp)
