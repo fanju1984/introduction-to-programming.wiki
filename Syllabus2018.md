@@ -323,4 +323,4 @@ group9
   * [空间位置搜索](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2017/space_loc.cpp)
   * [括号匹配检查](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2017/bracket.cpp)
   * [排列问题](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2017/pro06.cpp)
-  * [【测试数据】](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/2017Final.zip)
+  * [【测试数据】](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programmin/exam/2017Final.zip)
