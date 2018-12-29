@@ -280,6 +280,11 @@
  * [swap.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/swap.c),
  * [sorted_create.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/sorted_create.c)
 
+## 第十讲    12月29日    期末复习课件
+
+ * [Dis05.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/Dis05.ppt)
+
+
 # 课程大作业
 * [大作业Kick-Off课件](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/course-project/2018/CourseProject-Intro.ppt)
 * [大作业详细需求文档](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/course-project/2018/CourseProject2018-20181227.pdf)【2018-12-27已更新】
