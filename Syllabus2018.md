@@ -290,6 +290,7 @@
 * [大作业详细需求文档](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/course-project/2018/CourseProject2018-20181227.pdf)【2018-12-27已更新】
 * [大作业工程文件夹](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/course-project/2018/stock2018/)【[压缩包整体下载](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/course-project/2018/stock2018_for_Dev.zip)】
 * [大作业数据](https://pan.baidu.com/s/1W4ixG-lfaRn7MQ3ildVPRg)  提取码：c2yf 
+* [大作业测试用例地址以及说明文档](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/course-project/2018/test_case.md)
 * 分组情况：第一人为组长
 ```
 group1 
