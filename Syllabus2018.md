@@ -282,7 +282,7 @@
 
 ## 第十讲    12月29日    期末复习课件
 
- * [Dis05.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/Dis05.ppt)
+ * [Dis05.ppt](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/slides/2018/Dis05.ppt)【更新日期：2019年1月5日】
 
 
 # 课程大作业
