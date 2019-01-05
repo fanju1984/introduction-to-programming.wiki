@@ -327,3 +327,20 @@ group9
   * [括号匹配检查](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2017/bracket.cpp)
   * [排列问题](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2017/pro06.cpp)
   * [【测试数据】](https://github.com/fanju1984/introduction-to-programming/tree/master/introduction-to-programming/exam/2017Final.zip)
+
+* 2016年期末考试示例程序
+    * [进制转换](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/finalterm2016/pro01.c)
+    * [字符串移位包含](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/finalterm2016/pro02.c)
+    * [平均成绩排序](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/finalterm2016/pro03.c)
+    * [整数乘法](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/finalterm2016/pro04.c)
+    * [黄页建立](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/finalterm2016/pro05.c)
+    * [DNA模糊匹配](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/finalterm2016/fuzzy_match.c)
+
+* 2015年期末考试示例程序
+
+    * [pro01.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2015/pro01.c)
+    * [pro02_1.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2015/pro02_1.c)
+    * [pro03.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2015/pro03.c)
+    * [pro04_1.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2015/pro04_1.c)
+    * [pro05.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2015/pro05.c)
+    * [pro06.c](https://github.com/fanju1984/introduction-to-programming/blob/master/introduction-to-programming/code/final2015/pro06.c)
